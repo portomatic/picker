@@ -85,7 +85,7 @@ jobs:
       - name: Build Android Example App and Library
         run: cd example/android && ./gradlew clean assembleDebug
   ios:
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     strategy:
       matrix:
         node-version: [22, 24]
@@ -109,7 +109,7 @@ jobs:
             -destination 'generic/platform=iOS Simulator' \
             CODE_SIGNING_ALLOWED=NO build
   macos:
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     strategy:
       matrix:
         node-version: [22, 24]
